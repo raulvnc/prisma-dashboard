@@ -1,0 +1,4 @@
+Copie para esta pasta os arquivos da camada Ouro gerados pela Seção 6 do notebook
+(Drive: DatasetPRISMA/ouro/):
+  - cubo_indicadores.parquet
+  - modelo_hipertensao.json
