@@ -1,0 +1,23 @@
+{
+  "variaveis": {
+    "const": -7.195047233717047,
+    "idade_10anos": 0.5889956664485745,
+    "imc_5kg": 0.5700595404829679,
+    "sexo_feminino": 0.0894713154304489,
+    "esc_0a8": 0.451222841216174,
+    "esc_9a11": 0.24121508822544882
+  },
+  "escalas": {
+    "idade_10anos": "idade / 10",
+    "imc_5kg": "imc / 5"
+  },
+  "limiar_youden": 0.3167077248689807,
+  "auc_teste": 0.7973214938960644,
+  "odds_ratios": {
+    "Idade (+10 anos)": 1.802,
+    "IMC (+5 kg/m²)": 1.768,
+    "Sexo feminino": 1.094,
+    "Escolaridade 0–8 anos": 1.57,
+    "Escolaridade 9–11 anos": 1.273
+  }
+}
